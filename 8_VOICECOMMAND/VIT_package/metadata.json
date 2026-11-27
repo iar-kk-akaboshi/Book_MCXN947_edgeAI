@@ -1,0 +1,70 @@
+{
+  "copyright": "Copyright 2021-2025 NXP",
+  "license": "SPDX-License-Identifier: BSD-3-Clause",
+  "id": "db958330-e610-11f1-a716-4324b647ddbb",
+  "builder": "2026.2.0",
+  "version": "26.06.00",
+  "language": "Japanese",
+  "platform": "MCXN94X",
+  "lexicon": "Lexicon",
+  "wakewords": [
+    {
+      "phrase": "おす ｎｘｐ",
+      "penalty": 0
+    },
+    {
+      "phrase": "アサ だ",
+      "penalty": 0
+    }
+  ],
+  "commands": [
+    {
+      "phrase": "ミュート",
+      "penalty": 0
+    },
+    {
+      "phrase": "次",
+      "penalty": 0
+    },
+    {
+      "phrase": "スキップ",
+      "penalty": 0
+    },
+    {
+      "phrase": "デバイス を ペアリング",
+      "penalty": 0
+    },
+    {
+      "phrase": "ポーズ",
+      "penalty": 0
+    },
+    {
+      "phrase": "ストップ",
+      "penalty": 0
+    },
+    {
+      "phrase": "電源 オフ",
+      "penalty": 0
+    },
+    {
+      "phrase": "電源 オン",
+      "penalty": 0
+    },
+    {
+      "phrase": "曲 を かけて",
+      "penalty": 0
+    },
+    {
+      "phrase": "ゲーム を する",
+      "penalty": 0
+    },
+    {
+      "phrase": "アニメ を 見る",
+      "penalty": 0
+    },
+    {
+      "phrase": "映画 を 見る",
+      "penalty": 0
+    }
+  ]
+}
